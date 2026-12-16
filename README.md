@@ -4,8 +4,6 @@ A Power BI dashboard that turns raw video-sensor traffic counts into usable info
 
 **Tools:** Power BI, Power Query (M), DAX, Excel
 
-▶️ **[Watch the 3-minute walkthrough](ADD-YOUR-YOUTUBE-LINK-HERE)**
-
 ![Start page of the dashboard](start-page.png)
 
 ## The problem
